@@ -10,13 +10,13 @@
    "files": {
     "s3-round": {
      "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/jimocchi-1.2/jimocchi-1.2-s3-round.bin",
-     "size": 1365056,
-     "sha256": "7c318440270c0804677a7ffa43d7a36f2eafac585c234f56dad30cb4d4de1c0c"
+     "size": 1364784,
+     "sha256": "a6c3a234a5396fb1d4b2f3ca3c25ef21c8260e436c2d35298f6e359f904f0aac"
     },
     "ws154": {
      "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/jimocchi-1.2/jimocchi-1.2-ws154.bin",
-     "size": 1369616,
-     "sha256": "3a1b7b6bd109b4b5261e20f0a877ed00ecb95a373bb831b7190bfc2b8549fd53"
+     "size": 1369392,
+     "sha256": "0e7343980ef70715a8ecc2b7f51331a2ab1f79cf6a57aaea90e994517b359408"
     }
    }
   },
