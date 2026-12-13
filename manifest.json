@@ -19,6 +19,26 @@
      "sha256": "3a1b7b6bd109b4b5261e20f0a877ed00ecb95a373bb831b7190bfc2b8549fd53"
     }
    }
+  },
+  {
+   "id": "clock",
+   "name": "とけい",
+   "note": "シンプルな時計",
+   "symbol": "clock",
+   "ver": "0.1",
+   "changes": "はじめての版",
+   "files": {
+    "s3-round": {
+     "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/clock-0.1/clock-0.1-s3-round.bin",
+     "size": 657968,
+     "sha256": "6af62ec91abac6abeb88dc572375ab4cf601aea8801becf895e37bf9352a24c2"
+    },
+    "ws154": {
+     "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/clock-0.1/clock-0.1-ws154.bin",
+     "size": 660000,
+     "sha256": "935864e67783e330c9c5399d7681bcd75a203ce5aa004cc7a322d79ac2488e38"
+    }
+   }
   }
  ]
 }
