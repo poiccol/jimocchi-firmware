@@ -30,13 +30,13 @@
    "files": {
     "s3-round": {
      "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/clock-0.1/clock-0.1-s3-round.bin",
-     "size": 657968,
-     "sha256": "6af62ec91abac6abeb88dc572375ab4cf601aea8801becf895e37bf9352a24c2"
+     "size": 657728,
+     "sha256": "40f1fa84353d99f00bbdfa2b2978b7fd8f5b25beca600692cd43ae6ab84cd29b"
     },
     "ws154": {
      "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/clock-0.1/clock-0.1-ws154.bin",
-     "size": 660000,
-     "sha256": "935864e67783e330c9c5399d7681bcd75a203ce5aa004cc7a322d79ac2488e38"
+     "size": 659760,
+     "sha256": "73ae13f5371ea42ad797b2f1a1fbed3102cb3b748aa92d6d56573e1f136804d3"
     }
    }
   }
