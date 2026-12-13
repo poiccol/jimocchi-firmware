@@ -1,1 +1,24 @@
-{"items":[]}
+{
+ "items": [
+  {
+   "id": "jimocchi",
+   "name": "じもっち",
+   "note": "持ち歩いて育てる、ポケットの相棒",
+   "symbol": "sparkles",
+   "ver": "1.1",
+   "changes": "はじめての 版（アプリから 更新 できる 土台 入り）",
+   "files": {
+    "s3-round": {
+     "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/jimocchi-1.1/jimocchi-1.1-s3-round.bin",
+     "size": 1358288,
+     "sha256": "46a4f05b11cc5220362d03d9446e45c706ec65c389b6f78022c43968dcb244c1"
+    },
+    "ws154": {
+     "url": "https://github.com/poiccol/jimocchi-firmware/releases/download/jimocchi-1.1/jimocchi-1.1-ws154.bin",
+     "size": 1362880,
+     "sha256": "93e87ac950d48b9015779e21689453b5ca04445a02669e91aad39744855dac2d"
+    }
+   }
+  }
+ ]
+}
